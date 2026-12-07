@@ -31,7 +31,7 @@ jobs:
         env:
           RHEA_SPA: "1"
           RHEA_BASE: "/rhea-health-marketing/"
-          VITE_APP_URL: "https://okhaibhor101chris.betadrop.site"
+          VITE_APP_URL: "https://rhea-health-inc.github.io/rhea-health-app"
         run: npm run build
       - name: Prepare Pages artifact (SPA shell + route copies + 404 fallback)
         run: |
